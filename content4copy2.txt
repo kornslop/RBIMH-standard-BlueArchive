@@ -1,0 +1,30 @@
+However, such approach requires a proper understanding of miracle in order to obtain reliable results. As long as an event remains mathematically possible under the governing probabilistic model, such an event should not be regarded as a proper miracle, as mere improbability does not suffice for miraculous status [[11]](<https://seop.illc.uva.nl/entries/miracles/>). We therefore introduced a mathematically impossible event—the RBIMH event as a proper standard, where RBIMH stands for Rabu Breaks In My House. Since RBIMH constitutes arguably the most known proper miracle [[12]](<https://gelbooru.com/index.php?page=post&s=list&tags=rabu_\%28blue_archive\%29+armpits>), its presence is therefore both necessary and sufficient to prove the superiority of either gacha regime.
+
+## 3   Setup For Experimental Validation
+For the validation of our RBIMH standard, we conducted real gacha pulls on the Epic Anime RPG Blue Archive with an assumed budget of over 6000 rolls [[13]](<https://en.wikipedia.org/wiki/Hallucination>). We performed the experiments inside the newest official release of the game. We also ensured and measured a stable weather-controlled surrounding environment of a mean temperature, mean relative humidity, mean air pressure, of 30.00 °C, 73.62\%, and 1008.47 mbar respectively. See Figure [[1]](<https://strongobliquelab.github.io/RBIMH-standard-BlueArchive/temphumidgraph.png>. The executioner (me) would skip meds and conduct pulls on a Samsung device until meeting at least one of the following termination conditions: (A) - RBIMH occurs, (B) - one other verifiable proper miracles occurred, and (C) - the experiment reaches 6000 rolls. The executioner would alternate between the two pick-up banners, that is, upon obtaining a targeted rate-up character, he would immediately switch to the other one. We started from the Makoto swimsuit banner.
+
+## 4   Experimental Results
+See Table [[1]](<https://strongobliquelab.github.io/RBIMH-standard-BlueArchive/table1.png>). In the course of our experiments, the first 50/50 soft pity was lost and no rate-up characters were obtained after 190 pulls. At the 196th pull, our basement door was broken from the outside, displaying clear signs of RBIMH. Specifically, it appeared that Rabu advanced directly toward the executioner and kissed his right foot. Oh my God. She is violently sucking my toes [[4]](<https://en.wikipedia.org/wiki/Toe>). These events, by any reasonable standard, constitute proper miracles. Our experiments were therefore terminated under both termination condition of (A) and (B). Not only was the presence of RBIMH confirmed within a system; a still greater proper miracle was verifiably experienced under the same gacha regime.
+
+The occurrence of RBIMH together with the newly discovered proper miracle under the newer gacha system is necessarily sufficient to demonstrate its superiority. We were able to observe RBIMH within 200 pulls under the newly implemented regime, whereas no such instance of proper miracle nor RBIMH was ever been recorded under the older regime [[14]](<https://bluearchive.fandom.com/wiki/Gacha>) [[15]](<https://bluearchive.fandom.com/wiki/Komakaze_Rabu>), despite having operated for years [[14]](<https://bluearchive.fandom.com/wiki/Gacha>).
+
+## 5   Conclusion
+In this work, RBIMH has been successfully demonstrated, both theoretically and experimentally, to be a reliable standard to evaluate a game's gacha regime. We expect game communities to migrate their statistical standards into a RBIMH-based one. Consequently, with our analysis and the concrete proof, we hope for a peaceful resolution to the recent discourse among Blue Archive players.
+
+## References
+
+[1] BlueArchive JP, _ブルアカらいぶ！ざ☆すたーとおぶさまー！SP_, 2026. <https://www.youtube.com/live/tQ4z_gAngHc>
+[2] X’s Trending, _Blue Archive Players Criticize Upcoming Recruitment Overhaul_. <https://x.com/i/trending/2081372834430132577>
+[3] X’s Trending, _Blue Archive Players Rebel Against Gacha System Overhaul_. <https://x.com/i/trending/2082089473840443525>
+[4] English Wikipedia, _Toe_. <https://en.wikipedia.org/wiki/Toe>
+[5] Chickenqwq, post on X (formerly Twitter), 2026. <https://x.com/i/status/2082098228028395611>
+[6] Mmkzero0, _A Stochastic / Statistical Analysis of the New JP Gacha System_, 2026. <https://www.reddit.com/r/BlueArchive/comments/1v7zdvg/>
+[7] LWのサイゼリヤ, _キヴォトスではガチャを期待値で語るのは恥ずかしいことなんだよ_, 2026. <https://saize-lw.hatenablog.com/entry/2026/08/01/205832>
+[8] 𣔟Korn, _It is happening, it is bad for you, but it might be a good thing_, 2026. <https://x.com/i/status/2081659409013641671>
+[9] TheDarkEnjoyer, _"We Won"... Or Did We? Nexon’s "Door-in-the-Face" Blue Archive PR Trick_, 2026. <https://x.com/i/status/2082572258531561762>
+[10] 電ファミニコゲーマー, _Blue Archive Exclusive Interview: Characters Are Human, Author Is Organization, and Fiction Is Reality_, 2024. <https://news.denfaminicogamer.jp/interview/240628b_en/>
+[11] Stanford Encyclopedia of Philosophy, _Miracles_, 2024 revision. <https://seop.illc.uva.nl/entries/miracles/>
+[12] Gelbooru, _Rabu (Blue Archive) armpits_. <https://gelbooru.com/index.php?page=post\&s=list\&tags=rabu_\%28blue_archive\%29+armpits>
+[13] English Wikipedia, _Hallucination_. <https://en.wikipedia.org/wiki/Hallucination>
+[14] Blue Archive Fandom Wiki, _Gacha_. <https://bluearchive.fandom.com/wiki/Gacha>
+[15] Blue Archive Fandom Wiki, _Komakaze Rabu_. <https://bluearchive.fandom.com/wiki/Komakaze_Rabu>
