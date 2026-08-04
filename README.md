@@ -4,4 +4,4 @@
 
 The full documentation can be accessed from https://strongobliquelab.github.io/RBIMH-standard-BlueArchive/RBIMH_Standard_BlueArchive_Korn.pdf
 
-The copy-paste ready version for Discord can be accessed from https://strongobliquelab.github.io/RBIMH-standard-BlueArchive/content4copy1.txt and https://strongobliquelab.github.io/RBIMH-standard-BlueArchive/content4copy2.txt. Please be aware that its content was reduced and cut to fit Discord's text limit. Because of its length (10k characters), it is highly advised to redistribute the copy-paste version using an account with Nitro.
+The copy-paste ready version for Discord is in two parts and can be accessed from https://strongobliquelab.github.io/RBIMH-standard-BlueArchive/content4copy1.txt and https://strongobliquelab.github.io/RBIMH-standard-BlueArchive/content4copy2.txt. Please be aware that its content was reduced and cut to fit Discord's text limit. Because of its length (10k characters), it is highly advised to redistribute the copy-paste version using an account with Nitro.
